@@ -1,0 +1,8 @@
+pandas
+marimo
+matplotlib
+japanize_matplotlib
+seaborn
+kaggle
+scikit-learn
+lightgbm
